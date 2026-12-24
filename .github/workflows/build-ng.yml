@@ -42,7 +42,7 @@ jobs:
         run: |
           set -euo pipefail
           test -s pldmgr.elf
-          make clean all
+          make clean all SDK="$PS5_PAYLOAD_SDK"
           ls -l autoloader.elf
           file autoloader.elf || true
           cp autoloader.elf elnino-autoload-ng.elf
